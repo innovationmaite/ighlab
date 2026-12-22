@@ -25,10 +25,10 @@ const FounderProfile = () => {
           <div className="section-animate">
             <div className="inline-flex items-center mb-2">
               <Globe className="h-5 w-5 text-purple-600 mr-2" />
-              <span className="text-sm font-medium text-purple-600 uppercase tracking-wider">Global Health Innovator</span>
+              <span className="text-sm font-medium text-purple-600 tracking-wider">Global health innovator</span>
             </div>
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">Maite Gieskes</h2>
-            <h3 className="text-xl text-blue-600 mb-6">Founder & Medical Device Engineer</h3>
+            <h3 className="text-xl text-blue-600 mb-6">Founder & medical device engineer</h3>
             
             <p className="text-gray-700 mb-6">
               Maite Gieskes is an award-winning medical device engineer with extensive experience 
@@ -43,7 +43,7 @@ const FounderProfile = () => {
                   <Award className="text-purple-600 h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg">Global Impact</h4>
+                  <h4 className="font-semibold text-lg">Global impact</h4>
                   <ul className="mt-2 space-y-2 text-gray-600">
                     <li>• Developed multiple medical devices specifically designed for low-resource settings across continents</li>
                     <li>• Led international cross-functional teams in designing healthcare solutions for diverse cultural contexts</li>
@@ -59,7 +59,7 @@ const FounderProfile = () => {
                   <Mic className="text-blue-600 h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg">International Advocacy</h4>
+                  <h4 className="font-semibold text-lg">International advocacy</h4>
                   <ul className="mt-2 space-y-2 text-gray-600">
                     <li>• Speaker at United Nations forums on healthcare innovation and sustainable development</li>
                     <li>• Presented at global health conferences across five continents</li>
@@ -74,7 +74,7 @@ const FounderProfile = () => {
                   <Users className="text-teal-600 h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg">Collaborative Leadership</h4>
+                  <h4 className="font-semibold text-lg">Collaborative leadership</h4>
                   <ul className="mt-2 space-y-2 text-gray-600">
                     <li>• Built partnerships with healthcare institutions across 20+ countries</li>
                     <li>• Established knowledge-sharing networks between medical professionals worldwide</li>

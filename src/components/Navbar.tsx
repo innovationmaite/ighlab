@@ -41,7 +41,7 @@ const Navbar = () => {
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center space-x-8">
           <a href="#about" className="text-gray-700 hover:text-purple-600 transition-colors font-medium">
-            Our Vision
+            Our vision
           </a>
           <a href="#founder" className="text-gray-700 hover:text-purple-600 transition-colors font-medium">
             Leadership
@@ -54,7 +54,7 @@ const Navbar = () => {
             size="sm"
             onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
           >
-            Join Our Network
+            Join our network
           </Button>
         </div>
 
@@ -64,7 +64,7 @@ const Navbar = () => {
             variant="ghost" 
             size="icon" 
             onClick={toggleMenu}
-            aria-label="Toggle Menu"
+            aria-label="Toggle menu"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </Button>
@@ -82,7 +82,7 @@ const Navbar = () => {
             className="text-xl font-medium text-gray-800 hover:text-purple-600 transition-colors"
             onClick={() => setIsOpen(false)}
           >
-            Our Vision
+            Our vision
           </a>
           <a 
             href="#founder" 
@@ -105,7 +105,7 @@ const Navbar = () => {
               setIsOpen(false);
             }}
           >
-            Join Our Network
+            Join our network
           </Button>
         </div>
       </div>

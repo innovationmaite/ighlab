@@ -18,7 +18,7 @@ Changes made via Lovable will be committed automatically to this repo.
 
 If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable. Micha is using VSCode and recommends.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Install Node.js 22 or 24 and npm before starting - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 Follow these steps:
 
@@ -40,6 +40,10 @@ Use npm and the committed `package-lock.json` for reproducible installs. The
 development server listens at `http://127.0.0.1:8080` by default. Keep it local;
 do not expose it through public tunnels or forwarded ports. Publish the static
 production build to GitHub Pages rather than running the development server.
+
+On Windows PowerShell, use `npm.cmd ci` and `npm.cmd run dev` if execution policy
+blocks `npm.ps1`. Open the local URL printed by Vite (normally
+`http://127.0.0.1:8080`) and press Ctrl+C in the terminal to stop the server.
 
 **Edit a file directly in GitHub**
 

@@ -53,7 +53,7 @@ const ContactSection = () => {
           <div className="inline-flex items-center justify-center mb-4">
             <Handshake className="h-8 w-8 text-purple-600" />
           </div>
-          <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-purple-700 to-blue-600">Join Our Global Movement</h2>
+          <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-purple-700 to-blue-600">Join our global movement</h2>
           <p className="text-lg text-gray-700">
             Be part of a worldwide community working to transform healthcare through collaborative 
             innovation. Whether you're a healthcare professional, engineer, designer, policymaker, 
@@ -65,7 +65,7 @@ const ContactSection = () => {
           <div className="bg-white p-8 rounded-lg shadow-sm border border-gray-100 transform transition-all duration-300 hover:shadow-md">
             <h3 className="text-2xl font-semibold mb-6 flex items-center">
               <Globe className="h-6 w-6 text-purple-600 mr-2" />
-              <span>Connect With Us</span>
+              <span>Connect with us</span>
             </h3>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="space-y-2">
@@ -97,7 +97,7 @@ const ContactSection = () => {
               
               <div className="space-y-2">
                 <label htmlFor="organization" className="block text-sm font-medium text-gray-700">
-                  Organization (Optional)
+                  Organization (optional)
                 </label>
                 <Input 
                   id="organization" 
@@ -126,7 +126,7 @@ const ContactSection = () => {
                 className="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 transition-colors"
               >
                 <Send size={16} className="mr-2" />
-                Join Our Network
+                Join our network
               </Button>
             </form>
           </div>
@@ -138,7 +138,7 @@ const ContactSection = () => {
                   <Mail className="text-purple-600 h-6 w-6" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg">Global Inquiries</h4>
+                  <h4 className="font-semibold text-lg">Global inquiries</h4>
                   <p className="mt-1 text-gray-600">
                     For collaboration opportunities, partnerships, or questions about our mission:
                   </p>
@@ -156,7 +156,7 @@ const ContactSection = () => {
                   <MessageSquare className="text-blue-600 h-6 w-6" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg">Knowledge Exchange</h4>
+                  <h4 className="font-semibold text-lg">Knowledge exchange</h4>
                   <p className="mt-1 text-gray-600">
                     Join our global community of innovators, practitioners, and thought leaders. 
                     Share your expertise, learn from others, and contribute to building solutions 
@@ -170,7 +170,7 @@ const ContactSection = () => {
                   <Handshake className="text-teal-600 h-6 w-6" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg">UN SDG Alignment</h4>
+                  <h4 className="font-semibold text-lg">UN SDG alignment</h4>
                   <p className="mt-1 text-gray-600">
                     Our lab is committed to supporting the UN Sustainable Development Goals. 
                     We welcome partnerships with organizations and individuals working toward these shared 

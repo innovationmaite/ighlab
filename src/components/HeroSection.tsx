@@ -14,7 +14,7 @@ const HeroSection = () => {
           </div>
           
           <h1 className="text-3xl md:text-5xl lg:text-6xl font-heading font-bold leading-tight tracking-tighter text-balance max-w-4xl bg-clip-text text-transparent bg-gradient-to-r from-purple-700 via-blue-600 to-teal-500">
-            Uniting Minds to Transform Global Healthcare
+            Uniting minds to transform global healthcare
           </h1>
           
           <p className="text-lg md:text-xl text-gray-700 max-w-3xl text-balance">
@@ -29,7 +29,7 @@ const HeroSection = () => {
               size="lg"
               onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
             >
-              Our Vision
+              Our vision
             </Button>
             <Button 
               variant="outline" 
@@ -37,7 +37,7 @@ const HeroSection = () => {
               size="lg"
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
             >
-              Join Our Movement
+              Join our movement
               <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>
           </div>

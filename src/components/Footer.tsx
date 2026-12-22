@@ -66,16 +66,16 @@ const Footer = () => {
             </div>
             
             <div>
-              <h4 className="text-lg font-semibold text-white mb-4">Get Involved</h4>
+              <h4 className="text-lg font-semibold text-white mb-4">Get involved</h4>
               <ul className="space-y-2">
                 <li>
                   <a href="#contact" className="text-gray-400 hover:text-white transition-colors">
-                    Stay in Touch
+                    Stay in touch
                   </a>
                 </li>
                 <li>
                   <a href="mailto:info@ighlab.org" className="text-gray-400 hover:text-white transition-colors">
-                    Partner With Us
+                    Partner with us
                   </a>
                 </li>
               </ul>
