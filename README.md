@@ -30,11 +30,16 @@ git clone <YOUR_GIT_URL>
 cd <YOUR_PROJECT_NAME>
 
 # Step 3: Install the necessary dependencies.
-npm i
+npm ci
 
 # Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
+
+Use npm and the committed `package-lock.json` for reproducible installs. The
+development server listens at `http://127.0.0.1:8080` by default. Keep it local;
+do not expose it through public tunnels or forwarded ports. Publish the static
+production build to GitHub Pages rather than running the development server.
 
 **Edit a file directly in GitHub**
 
